@@ -13,13 +13,13 @@ Thank you for your interest in contributing! This project thrives on community c
 Each entry should follow this format:
 
 ```markdown
-* [**Tutorial Title**](URL) - Brief description [Language/Framework]
+* [**Tutorial Title**](URL) - Brief description [Language / Framework]
 ```
 
 **Example:**
 
 ```markdown
-* [**Build a Large Language Model (From Scratch)**](https://github.com/rasbt/LLMs-from-scratch) - Implementing a ChatGPT-like LLM from scratch, step by step [Python]
+* [**Build a Large Language Model (From Scratch)**](https://github.com/rasbt/LLMs-from-scratch) - Implementing a ChatGPT-like LLM from scratch, step by step, based on Sebastian Raschka's book [Python / PyTorch]
 ```
 
 ## Quality Guidelines
@@ -30,11 +30,15 @@ Before submitting a tutorial, please ensure it meets these criteria:
 - **Complete** — The tutorial should be reasonably complete, not just a code snippet
 - **Educational** — The tutorial should explain concepts, not just provide code
 - **Working** — The code/tutorial should be functional and up-to-date
-- **Free** — The tutorial should be freely accessible (no paywall)
+- **Free** — The tutorial should be freely accessible. A free sign-up is acceptable; paywalled or members-only content is not
+
+### Reference implementations
+
+Most entries are step-by-step tutorials. Each category may also end with a few well-known open-source projects whose source code is worth studying (described as "study the source" or similar). These are the exception, not the rule: only widely used, readable codebases are accepted, and they are always listed after the tutorials.
 
 ## Rules
 
-- Add new entries at the **end** of the relevant category
+- Add new tutorials after the last tutorial in the relevant category, **before** any reference implementations at the end of that category
 - One tutorial per Pull Request (preferred, but not required)
 - Check that your link is not already listed
 - Do not add promotional content or low-quality tutorials

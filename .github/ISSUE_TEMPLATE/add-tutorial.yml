@@ -10,22 +10,27 @@ body:
       description: Which category does this tutorial belong to?
       options:
         - ChatGPT / LLM
+        - Tokenizer
+        - LLM Inference Engine
+        - Fine-tuning / RLHF Pipeline
         - Image Generator
-        - Voice Assistant
-        - Code Copilot
+        - World Model
+        - Multimodal Model
         - AI Agent
+        - AI Tool Use / Function Calling
+        - Coding Agent / Code Copilot
         - RAG System
-        - Search Engine
-        - Recommendation Engine
-        - Object Detector
+        - Embedding Model
+        - Vector Search / Semantic Search
+        - Voice Assistant
+        - Text-to-Speech
         - Neural Network
         - Transformer
-        - Fine-tuning / RLHF Pipeline
-        - Multimodal Model
-        - Text-to-Speech
-        - Embedding Model
-        - AI Tool Use / Function Calling
+        - Object Detector
+        - 3D Reconstruction
+        - Recommendation Engine
         - Autonomous Agent (RL)
+        - Robot Policy
         - Translator
         - OCR
         - New Category (describe below)
